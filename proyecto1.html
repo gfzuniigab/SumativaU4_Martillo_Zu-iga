@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selena Quintanilla - Página Principal</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #fceef7;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 950px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        /* SECCIÓN 1 */
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .flex {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .img-box {
+            width: 280px;
+            height: 260px;
+            background-size: cover;
+            background-position: center;
+            background-color: #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        .text-box {
+            width: 300px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.15);
+        }
+
+        .btn {
+            display: block;
+            margin: 15px auto 0;
+            padding: 10px 20px;
+            background: #b30059;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #d4006e;
+        }
+
+        /* TARJETAS CUADRADAS PEQUEÑAS */
+        .mini-box {
+            width: 200px;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        /* SECCIÓN 3 */
+        .big-img {
+            width: 350px;
+            height: 340px;
+            border-radius: 15px;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.25);
+        }
+
+        .side-buttons button {
+            width: 160px;
+            margin: 10px 0;
+            padding: 12px;
+            background: #d75aa5;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .side-buttons button:hover {
+            background: #b30059;
+        }
+
+        /* SECCIÓN FINAL */
+        .double-box {
+            width: 250px;
+            text-align: center;
+        }
+
+        .double-img {
+            width: 250px;
+            height: 240px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        hr {
+            width: 60%;
+            margin: 25px auto;
+            border: 1px solid #b30059;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SECCIÓN 1 -->
+    <div class="section flex">
+        <div class="img-box" style="background-image: url('https://media.vogue.mx/photos/5e555e3ff9b1a500085656e1/2:3/w_2560%2Cc_limit/selena-quintanilla-body-p%25C3%25BArpura.jpg');"></div>
+
+        <div class="text-box">
+            <h3>Bienvenida</h3>
+            <p>Explora la vida, música y legado de la Reina del Tex-Mex.</p>
+            <button class="btn" onclick="irBiografia()">Leer Biografía</button>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 2 -->
+    <div class="section">
+        <div class="flex">
+            <div class="mini-box">
+                <p>Álbumes icónicos</p>
+            </div>
+
+            <div class="img-box" style="width:260px; height:260px; background-image:url('https://i.scdn.co/image/ab6761610000e5eb1fa7004c10fc83a71f3b42b3');"></div>
+
+            <div class="mini-box">
+                <p>Premios y logros</p>
+            </div>
+
+            <div class="mini-box">
+                <p>Moda y estilo</p>
+            </div>
+
+            <div class="mini-box">
+                <p>Galería visual</p>
+            </div>
+        </div>
+
+        <button class="btn" onclick="alert('Pronto disponible')">Explorar</button>
+    </div>
+
+    <!-- SECCIÓN 3 -->
+    <div class="section flex">
+        <div class="big-img" style="background-image:url('https://i.pinimg.com/736x/2d/a8/0b/2da80b4098adeb7c8385fcb9ba91cfb1.jpg');"></div>
+
+        <div>
+            <div class="text-box" style="width: 240px;">
+                <h3>Sobre Selena</h3>
+                <p>Una visión rápida sobre su impacto cultural.</p>
+            </div>
+
+            <div class="side-buttons">
+                <button onclick="alert('Pronto disponible')">Música</button>
+                <button onclick="alert('Pronto disponible')">Moda</button>
+                <button onclick="alert('Pronto disponible')">Logros</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN FINAL -->
+    <div class="section flex">
+        <div class="double-box">
+            <div class="double-img" style="background-image:url('https://www.bandamax.tv/_next/image?url=https%3A%2F%2Fst1.uvnimg.com%2Fed%2F2f%2F58cf5fc46afdc147781ad91145c4%2Fselenaetceterainc-275157144-503152774681112-8911693985001132910-n.jpg&w=1280&q=75');"></div>
+            <p>Presentaciones en vivo</p>
+        </div>
+
+        <div class="double-box">
+            <div class="double-img" style="background-image:url('https://mamaslatinas.com/wp-content/uploads/2024/10/1015-SELENAarchivo1995.jpg');"></div>
+            <p>Momentos icónicos</p>
+        </div>
+    </div>
+
+    <hr>
+
+</div>
+
+<script>
+    function irBiografia() {
+        window.location.href = "biografia.html"; 
+    }
+</script>
+
+</body>
+</html>
